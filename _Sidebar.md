@@ -2,5 +2,7 @@
 
 [Instalaciones](Instalaciones)
 
-### Footer
+[Contact](Contact)
+
+[About](About)
 
